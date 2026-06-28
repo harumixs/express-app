@@ -1,7 +1,6 @@
 {
   "name": "bb55412a-705e-4cdb-a958-bee647353427",
   "version": "1.0.0",
-  "description": "",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -19,5 +18,6 @@
   "homepage": "https://github.com/harumixs/express-app#readme",
   "dependencies": {
     "express": "^5.2.1"
-  }
+  },
+  "description": ""
 }
